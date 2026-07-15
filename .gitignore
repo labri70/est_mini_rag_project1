@@ -1,37 +1,24 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
 
-# Virtual environments
-.venv/
-venv/
-ENV/
-env/
-
-# Testing / coverage
-.pytest_cache/
-.coverage
-htmlcov/
-coverage.xml
-*.cover
-
-# Jupyter / notebooks
-.ipynb_checkpoints/
-
-# IDE / editor
-.vscode/
-.idea/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Build / distribution
-build/
-dist/
-*.egg-info/
-.eggs/
+# Node dependencies
+node_modules
 
 # Logs
+logs
 *.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
