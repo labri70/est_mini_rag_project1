@@ -1,0 +1,10 @@
+{"id":"doc_001","title":"서비스 개요","category":"intro","source":"sample","text":"미노 RAG 서비스는 1인 개발자와 1인 사업자가 자신의 문서로 Q&A 챗봇을 만들 수 있도록 돕는 미니 프로젝트입니다."}
+{"id":"doc_002","title":"주요 기능","category":"feature","source":"sample","text":"주요 기능은 문서 업로드, 문서 청킹, ChromaDB 저장, 의미 기반 검색, LLM 답변 생성, Streamlit 화면 제공입니다."}
+{"id":"doc_003","title":"대상 사용자","category":"customer","source":"sample","text":"이 서비스는 강의 자료, 사업 FAQ, 제품 설명서, 블로그 글을 기반으로 질문 답변 시스템을 만들고 싶은 사람에게 적합합니다."}
+{"id":"doc_004","title":"RAG 흐름","category":"rag","source":"sample","text":"RAG 파이프라인은 원본 문서 준비, 청킹, 임베딩, 벡터DB 저장, 질문 검색, LLM 답변 생성 순서로 구성됩니다."}
+{"id":"doc_005","title":"ChromaDB 저장","category":"database","source":"sample","text":"ChromaDB는 PersistentClient를 사용하면 작업 폴더 안의 chroma_db 폴더에 데이터를 저장할 수 있습니다."}
+{"id":"doc_006","title":"API 키 관리","category":"security","source":"sample","text":"OpenAI API 키는 코드에 직접 작성하지 않고 .env 파일이나 Streamlit secrets에 저장해야 합니다."}
+{"id":"doc_007","title":"검색 품질","category":"quality","source":"sample","text":"검색 품질을 높이려면 문서를 너무 길게 저장하지 말고 제목, 카테고리, 본문을 명확히 나누는 것이 좋습니다."}
+{"id":"doc_008","title":"Streamlit 화면","category":"ui","source":"sample","text":"Streamlit 앱에는 질문 입력창, 검색된 근거 문서 표시 영역, 최종 답변 출력 영역을 구성할 수 있습니다."}
+{"id":"doc_009","title":"운영 주의점","category":"operation","source":"sample","text":"온라인 서비스로 운영하려면 API 키 보호, 서버 저장소 유지, 동시 사용자 처리, 비용 관리를 고려해야 합니다."}
+{"id":"doc_010","title":"확장 방향","category":"roadmap","source":"sample","text":"추후에는 PDF 업로드, 관리자 화면, 사용자별 문서 분리, 외부 벡터DB 연동, 답변 출처 표시 기능으로 확장할 수 있습니다."}
